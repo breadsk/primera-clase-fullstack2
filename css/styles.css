@@ -1,0 +1,58 @@
+.centrar{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    margin: 0 auto 0 auto;
+    margin: 0 auto;
+}
+
+.mostrar-flex{
+    display: flex;    
+}
+
+.flex-justify-center{
+    justify-content: center;
+}
+.flex-justify-space-around{
+    justify-content:space-around
+}
+.fondo-brown{
+    background-color: brown;
+}
+.texto-blanco{
+    color: aliceblue;
+}
+.font-family-courier{
+    font-family: 'Courier New', Courier, monospace;
+}
+.redondear-1{
+    border-radius: .3rem;
+}
+.redondear-2{
+    border-radius: .5rem;
+}
+.redondear-3{
+    border-radius: .7rem;
+}
+.redondear-4{
+    border-radius: .9rem;
+}
+.margin-top-0{
+    margin-top: 0;
+}
+.margin-bottom-0{
+    margin-bottom: 0;
+}
+.padding-top-1{
+    padding-top: 1rem;
+}
+.padding-bottom-1{
+    padding-bottom: 1rem;
+}
+.texto-mayus{
+    text-transform: uppercase;
+}
+.texto-cap{
+    text-transform: capitalize;
+}
